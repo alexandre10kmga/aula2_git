@@ -125,7 +125,8 @@ int main(void)
     // Ativando MOTOR1
     HAL_GPIO_WritePin(RL1_MOTOR1_GPIO_Port, RL1_MOTOR1_Pin, GPIO_PIN_SET);
     
-
+    // Alteração feature-1 por Dev-1
+    // Alteração feature-2 por Dev-1
 
 
   }
