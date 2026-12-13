@@ -114,6 +114,15 @@ int main(void)
       Systick1ms = 0;
 
     }
+
+    // LED1 - MCU RUN
+    if (Led1_tmr >= 500) {
+      HAL_GPIO_WritePin(LED1_RUN_GPIO_Port, LED1_RUN_Pin, GPIO_PIN_SET);
+    } else if (Led1_tmr < 500) {
+      HAL_GPIO_WritePin(LED1_RUN_GPIO_Port, LED1_RUN_Pin, GPIO_PIN_RESET);
+    }
+    
+
     
 
 
