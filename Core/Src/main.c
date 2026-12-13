@@ -122,7 +122,8 @@ int main(void)
       HAL_GPIO_WritePin(LED1_RUN_GPIO_Port, LED1_RUN_Pin, GPIO_PIN_RESET);
     }
     
-
+    // Ativando MOTOR1
+    HAL_GPIO_WritePin(RL1_MOTOR1_GPIO_Port, RL1_MOTOR1_Pin, GPIO_PIN_SET);
     
 
 
