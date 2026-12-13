@@ -18,6 +18,7 @@
 /* USER CODE END Header */
 /* Includes ------------------------------------------------------------------*/
 #include "main.h"
+#include "tim.h"
 #include "gpio.h"
 
 /* Private includes ----------------------------------------------------------*/
@@ -44,6 +45,9 @@
 
 /* USER CODE BEGIN PV */
 volatile uint8_t Systick1ms; 
+volatile uint16_t Led1_tmr;
+
+
 
 /* USER CODE END PV */
 
@@ -87,7 +91,14 @@ int main(void)
 
   /* Initialize all configured peripherals */
   MX_GPIO_Init();
+  MX_TIM1_Init();
   /* USER CODE BEGIN 2 */
+
+    // Timer´s do Sistema
+  HAL_TIM_OC_Start_IT(&htim1, TIM_CHANNEL_1);	// Start TIMER 100us
+  HAL_TIM_OC_Start_IT(&htim1, TIM_CHANNEL_2);	// Start TIMER 1ms
+  HAL_TIM_OC_Start_IT(&htim1, TIM_CHANNEL_3);	// Start TIMER 1s
+
 
   /* USER CODE END 2 */
 
