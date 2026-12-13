@@ -126,7 +126,7 @@ int main(void)
     HAL_GPIO_WritePin(RL1_MOTOR1_GPIO_Port, RL1_MOTOR1_Pin, GPIO_PIN_SET);
     
 
-
+    // Alteração feature-2 por Dev-2
 
   }
   /* USER CODE END 3 */
